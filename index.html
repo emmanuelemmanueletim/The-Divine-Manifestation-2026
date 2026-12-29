@@ -29,22 +29,28 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
+  position: relative;
+  isolation: isolate;
   color: var(--ink);
   background-color: var(--page);
-  background-image:
-    linear-gradient(rgba(252, 251, 250, .95), rgba(252, 251, 250, .95)),
-    url("abas.png");
-  background-position: center, center;
-  background-size: cover, min(46vw, 480px) auto;
-  background-repeat: no-repeat;
-  background-attachment: scroll;
   font: 500 16px/1.6 "Manrope", "Segoe UI", sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+body::before {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  content: "";
+  background: url("abas.png") no-repeat center / clamp(280px, 42vw, 480px) auto;
+  opacity: .1;
+  pointer-events: none;
 }
 button, input, textarea { font: inherit; }
 a { color: inherit; }
 
 .site-shell {
+  position: relative;
+  z-index: 1;
   width: min(1120px, calc(100% - 40px));
   margin: 0 auto;
 }
@@ -349,14 +355,19 @@ button:focus-visible, .button-link:focus-visible, .text-link:focus-visible {
 @media (max-width: 760px) {
   .site-shell { width: min(100% - 28px, 620px); }
   .site-header { width: min(100% - 28px, 620px); flex-wrap: wrap; gap: 10px 12px; padding: 10px 0; }
+  .brand-group { min-width: 0; flex: 1 1 0; gap: 8px; }
+  .brand-copy { min-width: 0; overflow: hidden; }
+  .brand-title, .brand-subtitle { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .nav-toggle { display: inline-flex; }
-  .logos img { width: 44px; height: 44px; }
-  .logos img:last-child { width: 40px; height: 40px; }
-  .brand-title { font-size: .9rem; }
-  .brand-subtitle { font-size: .73rem; }
+  .logos { gap: 6px; }
+  .logos img { width: 36px; height: 36px; }
+  .logos img:last-child { width: 32px; height: 32px; }
+  .brand-title { font-size: .78rem; }
+  .brand-subtitle { font-size: .66rem; }
   .site-nav {
     display: none;
     width: 100%;
+    flex: 0 0 100%;
     align-items: stretch;
     flex-direction: column;
     gap: 3px;
