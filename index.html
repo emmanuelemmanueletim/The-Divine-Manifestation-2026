@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Divine Manifestation 2026 Reflection Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --ink: #29262b;
+  --muted: #716c72;
+  --accent: #806b58;
+  --accent-soft: #f5f0eb;
+  --line: #ede8e3;
+  --paper: #fff;
+  --page: #fcfbfa;
+  --radius: 18px;
+  --shadow: 0 8px 26px rgba(49, 39, 31, .045);
+}
+@keyframes menu-open {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background-color: var(--page);
+  background-image:
+    linear-gradient(rgba(252, 251, 250, .95), rgba(252, 251, 250, .95)),
+    url("abas.png");
+  background-position: center, center;
+  background-size: cover, min(46vw, 480px) auto;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  font: 500 16px/1.6 "Manrope", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, textarea { font: inherit; }
+a { color: inherit; }
+
+.site-shell {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+}
+.nav-band {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  color: #f7f4f1;
+  background: #302d2b;
+  box-shadow: 0 5px 18px rgba(35, 29, 25, .1);
+  animation: soft-enter .65s ease-out both;
+}
+.site-header {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+}
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 auto;
+}
+.logos img {
+  display: block;
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+.logos img:last-child { width: 46px; height: 46px; }
+.brand-group { display: flex; align-items: center; gap: 14px; }
+.brand-copy { line-height: 1.3; }
+.brand-title { font-weight: 750; letter-spacing: -.02em; }
+.brand-subtitle { margin-top: 3px; color: rgba(247, 244, 241, .68); font-size: .82rem; }
+.site-nav { display: flex; align-items: center; gap: 5px; }
+.site-nav a {
+  padding: 8px 11px;
+  color: rgba(247, 244, 241, .78);
+  border-radius: 8px;
+  font-size: .84rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: color .18s ease, background .18s ease;
+}
+.site-nav a:hover, .site-nav a:focus-visible {
+  color: #fff;
+  background: rgba(255, 255, 255, .1);
+}
+.site-nav a:focus-visible { outline: 2px solid #d5c1aa; outline-offset: 2px; }
+.nav-toggle {
+  display: none;
+  width: 42px;
+  height: 40px;
+  min-height: 40px;
+  flex: 0 0 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 0;
+  color: #f7f4f1;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 9px;
+}
+.nav-toggle:hover { color: #fff; background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .34); }
+.nav-toggle span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 2px;
+  transition: transform .2s ease, opacity .2s ease;
+}
+.nav-toggle.is-open span:first-child { transform: translateY(7px) rotate(45deg); }
+.nav-toggle.is-open span:nth-child(2) { opacity: 0; }
+.nav-toggle.is-open span:last-child { transform: translateY(-7px) rotate(-45deg); }
+
+.hero {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 66px 0 52px;
+  text-align: center;
+  animation: soft-enter .75s ease-out .08s both;
+}
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: .75rem;
+  font-weight: 750;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+h1, h2, h3, p { margin-top: 0; }
+.hero h1 {
+  max-width: 740px;
+  margin: 0 auto 15px;
+  font-family: "Manrope", "Segoe UI", sans-serif;
+  font-size: clamp(2.15rem, 5vw, 3.55rem);
+  font-weight: 700;
+  letter-spacing: -.045em;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.hero-copy {
+  max-width: 600px;
+  margin: 0 auto 24px;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+.text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.section { margin: 0 0 58px; }
+#create, #event, #gospel { scroll-margin-top: 100px; }
+.section-heading {
+  max-width: 680px;
+  margin: 0 auto 22px;
+  text-align: center;
+}
+.section-heading h2 {
+  margin: 0 0 7px;
+  font: 750 clamp(1.65rem, 3vw, 2.15rem)/1.2 "Manrope", "Segoe UI", sans-serif;
+  letter-spacing: -.025em;
+}
+.section-heading p { margin: 0; color: var(--muted); }
+.resource-section .section-heading .eyebrow,
+.resource-kicker { font-weight: 800; }
+.resource-section .section-heading h2,
+.resource-card h2 { font-weight: 800; }
+.resource-section .section-heading p:not(.eyebrow) { color: #5f5960; font-weight: 600; }
+
+.creator-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(300px, .88fr);
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  animation: soft-enter .75s ease-out .16s both;
+}
+.preview-panel {
+  padding: 24px;
+  background: #f8f6f4;
+  border-right: 1px solid var(--line);
+}
+.panel-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.preview-frame {
+  overflow: hidden;
+  max-width: 620px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid rgba(51, 42, 34, .08);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(37, 28, 22, .08);
+}
+canvas { display: block; width: 100%; height: auto; }
+.preview-note { margin: 12px 0 0; color: var(--muted); font-size: .82rem; text-align: center; }
+
+.editor-panel { padding: 28px clamp(22px, 3vw, 38px); }
+.editor-panel h3 {
+  margin: 0 0 4px;
+  font: 750 1.55rem/1.25 "Manrope", "Segoe UI", sans-serif;
+}
+.editor-intro { margin: 0 0 20px; color: var(--muted); font-size: .9rem; }
+.field { margin-top: 17px; }
+label {
+  display: block;
+  margin-bottom: 7px;
+  color: #484149;
+  font-size: .85rem;
+  font-weight: 700;
+}
+.optional { color: var(--muted); font-weight: 500; }
+input[type="text"], input[type="file"], textarea {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  padding: 11px 13px;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid #dcd5cf;
+  border-radius: 9px;
+  outline: none;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+textarea { min-height: 116px; resize: vertical; }
+input[type="file"] { padding: 9px; color: var(--muted); font-size: .85rem; }
+input:focus-visible, textarea:focus-visible {
+  border-color: #9c7658;
+  box-shadow: 0 0 0 3px rgba(110, 74, 46, .12);
+}
+.field-tools { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 8px; }
+#count { color: var(--muted); font-size: .78rem; }
+button, .button-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  color: var(--accent);
+  background: #fff;
+  border: 1px solid #d8c9bc;
+  border-radius: 9px;
+  font-size: .88rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .16s ease, border-color .16s ease, transform .16s ease;
+}
+button:hover, .button-link:hover { background: #f8f4f0; border-color: #bda58f; }
+button:active, .button-link:active { transform: translateY(1px); }
+button:focus-visible, .button-link:focus-visible, .text-link:focus-visible {
+  outline: 3px solid #b98a62;
+  outline-offset: 3px;
+}
+.field-tools button { min-height: 38px; padding: 7px 12px; }
+.button-stack { display: grid; gap: 9px; margin-top: 23px; }
+.button-stack button { width: 100%; }
+.primary { color: #fff; background: #88735f; border-color: #88735f; }
+.primary:hover { color: #fff; background: #76624f; border-color: #76624f; }
+#status { min-height: 1.5em; margin: 12px 0 0; color: var(--accent); font-size: .84rem; }
+#saved {
+  padding: 12px;
+  color: var(--muted);
+  background: var(--accent-soft);
+  border-radius: 10px;
+  font-size: .83rem;
+}
+#saved img { display: block; width: 100%; margin-top: 10px; border-radius: 6px; }
+
+.resource-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.resource-card {
+  padding: 26px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 5px 16px rgba(49, 39, 31, .025);
+  animation: soft-enter .7s ease-out both;
+}
+.resource-card:nth-child(2) { animation-delay: .12s; }
+.resource-card:hover {
+  border-color: #e2d9d1;
+  box-shadow: 0 8px 22px rgba(49, 39, 31, .045);
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+.resource-kicker {
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.resource-card h2 {
+  margin: 0 0 8px;
+  font: 800 1.55rem/1.25 "Manrope", "Segoe UI", sans-serif;
+}
+.resource-card p { margin: 0 0 17px; color: #5f5960; font-size: .92rem; font-weight: 600; }
+.resource-links { display: grid; gap: 9px; }
+.resource-links .button-link { width: 100%; font-weight: 750; }
+.site-footer {
+  padding: 26px 0 34px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: .85rem;
+  text-align: center;
+}
+.site-footer em { display: inline-block; margin-top: 6px; color: var(--accent); font: italic 1.1rem Georgia, serif; }
+[hidden] { display: none !important; }
+
+@keyframes soft-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+
+@media (max-width: 760px) {
+  .site-shell { width: min(100% - 28px, 620px); }
+  .site-header { width: min(100% - 28px, 620px); flex-wrap: wrap; gap: 10px 12px; padding: 10px 0; }
+  .nav-toggle { display: inline-flex; }
+  .logos img { width: 44px; height: 44px; }
+  .logos img:last-child { width: 40px; height: 40px; }
+  .brand-title { font-size: .9rem; }
+  .brand-subtitle { font-size: .73rem; }
+  .site-nav {
+    display: none;
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 3px;
+    padding-top: 7px;
+    border-top: 1px solid rgba(255, 255, 255, .13);
+  }
+  .site-nav.is-open { display: flex; animation: menu-open .2s ease-out both; }
+  .site-nav a { padding: 9px 12px; font-size: .84rem; }
+  .site-nav a:hover { background: rgba(255, 255, 255, .1); }
+  .hero { padding: 48px 0 38px; }
+  .hero-copy { font-size: .96rem; }
+  .section { margin-bottom: 42px; }
+  .creator-card { grid-template-columns: 1fr; }
+  .preview-panel { order: 0; padding: 16px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .editor-panel { order: 1; padding: 22px 18px; }
+  .resource-grid { grid-template-columns: 1fr; gap: 13px; }
+  .resource-card { padding: 21px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+<div class="nav-band">
+  <header class="site-header">
+    <div class="brand-group">
+      <div class="logos">
+        <img src="bcs.png" alt="BCS logo">
+        <img src="abas.png" alt="ABAS University of Uyo logo">
+      </div>
+      <div class="brand-copy">
+        <div class="brand-title">The Divine Manifestation 2026</div>
+        <div class="brand-subtitle">ABAS University of Uyo Chapter</div>
+      </div>
+    </div>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#create">Create card</a>
+      <a href="#event">Watch live</a>
+      <a href="#gospel">Gospel</a>
+    </nav>
+  </header>
+</div>
+
+<main class="site-shell">
+  <section class="hero" aria-labelledby="hero-title">
+    <p class="eyebrow">Digital evangelism · December 28–31, 2026</p>
+    <h1 id="hero-title">Share the love. Offer a prayer. Spread the testimony.</h1>
+    <p class="hero-copy">Create a personal reflection card for The Divine Manifestation and share a little encouragement with someone today.</p>
+    <a class="text-link" href="#create">Create your reflection card <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <section class="section" id="create" aria-labelledby="create-title">
+    <div class="section-heading">
+      <h2 id="create-title">Make it yours</h2>
+      <p>Add a message, your name, and an optional photo. Your card preview updates as you create.</p>
+    </div>
+    <div class="creator-card">
+      <div class="preview-panel">
+        <div class="panel-label"><span>Card preview</span><span>PNG · High resolution</span></div>
+        <div class="preview-frame">
+          <canvas id="card" width="2048" height="2048" role="img" aria-label="Preview of your reflection card"></canvas>
+        </div>
+        <p class="preview-note">Your message and details will appear on the event template.</p>
+      </div>
+
+      <div class="editor-panel">
+        <h3 id="personalize-title">Your reflection</h3>
+        <p class="editor-intro">Write something kind, hopeful, or meaningful to you.</p>
+
+        <div class="field">
+          <label for="msg">Your prayer, blessing, love or testimony</label>
+          <textarea id="msg" rows="4" maxlength="220" placeholder="Write a prayer or message of love..."></textarea>
+          <div class="field-tools"><span id="count">0 / 220</span><button type="button" id="inspire">Inspire Me</button></div>
+        </div>
+
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" type="text" maxlength="30" placeholder="e.g., Grace Effiong">
+        </div>
+
+        <div class="field">
+          <label for="photo">Your photo <span class="optional">(optional)</span></label>
+          <input id="photo" type="file" accept="image/*">
+          <button type="button" id="remove" hidden>Remove photo</button>
+        </div>
+
+        <div class="button-stack">
+          <button type="button" id="download" class="primary">Download card</button>
+          <button type="button" id="share" hidden>Share card</button>
+          <button type="button" id="copy">Copy share caption</button>
+        </div>
+        <p id="status" role="status" aria-live="polite"></p>
+        <div id="saved" hidden>If the download didn’t start, press and hold this image to save it.<img alt="Your finished card"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section resource-section" aria-label="More ways to connect">
+    <div class="section-heading">
+      <p class="eyebrow">Stay connected</p>
+      <h2>Join in and go deeper</h2>
+      <p>Follow the event live or explore the Everlasting Gospel wherever you are.</p>
+    </div>
+    <div class="resource-grid">
+      <article class="resource-card" id="event">
+        <div class="resource-kicker">The event</div>
+        <h2>Watch The Divine Manifestation</h2>
+        <p>Join BCS StarCross TV Int’l for the event, December 28–31, 2026.</p>
+        <div class="resource-links">
+          <a class="button-link primary" href="https://www.youtube.com/live/raYADbVHefc?si=UBP4crhE8rgZRzDj" target="_blank" rel="noopener">Watch on YouTube</a>
+          <a class="button-link" href="https://www.facebook.com/share/v/1A3VTZoYEj/" target="_blank" rel="noopener">Watch on Facebook</a>
+        </div>
+      </article>
+      <article class="resource-card" id="gospel">
+        <div class="resource-kicker">Explore the teachings</div>
+        <h2>Go deeper in the Gospel</h2>
+        <p>Read the living words and teachings of Leader Olumba Olumba Obu, free on any device.</p>
+        <div class="resource-links">
+          <a class="button-link" href="https://play.google.com/store/apps/details?id=com.adixsoft.egc" target="_blank" rel="noopener">Android · Play Store</a>
+          <a class="button-link" href="https://apps.apple.com/us/app/bcs-everlasting-gospel/id1576319824" target="_blank" rel="noopener">iPhone · App Store</a>
+          <a class="button-link" href="https://bcs-egc.org/" target="_blank" rel="noopener">Read on the web</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    The Divine Manifestation 2026 · December 28–31
+    <br><em>Thank You Father</em>
+  </footer>
+</main>
+<script src="template.js"></script>
+<script src="quotes.js"></script>
+<script src="app.js"></script>
+<script>
+  const navToggle = document.getElementById('navToggle');
+  const siteNav = document.getElementById('siteNav');
+
+  function closeNavigation() {
+    navToggle.setAttribute('aria-expanded', 'false');
+    navToggle.setAttribute('aria-label', 'Open navigation');
+    navToggle.classList.remove('is-open');
+    siteNav.classList.remove('is-open');
+  }
+
+  navToggle.addEventListener('click', () => {
+    const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!isOpen));
+    navToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+    navToggle.classList.toggle('is-open', !isOpen);
+    siteNav.classList.toggle('is-open', !isOpen);
+  });
+  siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', closeNavigation));
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && navToggle.getAttribute('aria-expanded') === 'true') {
+      closeNavigation();
+      navToggle.focus();
+    }
+  });
+</script>
+</body>
+</html>
