@@ -44,8 +44,8 @@ function draw() {
   ctx.font = 'bold 50px Georgia, serif';
   ctx.fillStyle = '#6E4A2E';
   const label = name ? '— ' + name : '';
-  const d = photo ? 140 : 0, gap = photo && label ? 30 : 0;
-  const x = 966 - (d + gap + ctx.measureText(label).width) / 2, y = 1295;
+  const d = photo ? 250 : 0, gap = photo && label ? 30 : 0;
+  const x = 966 - (d + gap + ctx.measureText(label).width) / 2, y = 1255;
   if (photo) {
     const s = Math.min(photo.width, photo.height);
     ctx.save();
@@ -56,7 +56,7 @@ function draw() {
     ctx.restore();
     ctx.beginPath();
     ctx.arc(x + d / 2, y, d / 2, 0, Math.PI * 2);
-    ctx.lineWidth = 5;
+    ctx.lineWidth = 7;
     ctx.strokeStyle = '#6E4A2E';
     ctx.stroke();
   }
